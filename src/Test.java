@@ -17,5 +17,9 @@ public class Test {
         bProxy.Notify("Fatura");
         cProxy.Notify("Tempestade");
 
+        Notification d = NotificationFactory.create_SMS();
+        SMS_Adapter dAdapter = new SMS_Adapter((SMS) d);  // Cast para SMS
+        dAdapter.enviar();
+
     }
 }
