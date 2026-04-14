@@ -9,9 +9,13 @@ public class Test {
         Notification b = NotificationFactory.create_SMS();
         Notification c = NotificationFactory.create_Push();
 
-        a.Notify("Trabalho");
-        b.Notify("Fatura");
-        c.Notify("Tempestade");
+        Proxy_Notification aProxy = new Proxy_Notification(a);
+        Proxy_Notification bProxy = new Proxy_Notification(b);
+        Proxy_Notification cProxy = new Proxy_Notification(c);
+
+        aProxy.Notify("Trabalho");
+        bProxy.Notify("Fatura");
+        cProxy.Notify("Tempestade");
 
     }
 }
